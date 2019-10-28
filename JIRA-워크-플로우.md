@@ -1,1 +1,1 @@
-## # **[Jira 이슈타입별 화면 및 워크플로우 정의]**(https://github.com/ykhwang/ykhwang-github.com/blob/master/JIRA%20IssueTyp%EB%B3%84%20%ED%99%94%EB%A9%B4%20%EB%B0%8F%20%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0%20%EC%A0%95%EC%9D%98.pdf)
+[Jira 이슈 타입별 화면 및 워크플로우 정의](https://github.com/ykhwang/ykhwang-github.com/blob/master/JIRA%20IssueTyp%EB%B3%84%20%ED%99%94%EB%A9%B4%20%EB%B0%8F%20%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0%20%EC%A0%95%EC%9D%98.pdf)
