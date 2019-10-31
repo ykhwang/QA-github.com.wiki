@@ -36,4 +36,7 @@ _참고로 linux 이외의 OS에 Docker를 설치할 경우 Docker 수행을 위
 _그러나 Windows Hyper-v는 VM이 아닌 물리적인 장비에서 사용할 수 있는 기능이므로 Windows VM에 Docker설치 하면 안되는 거 같습니다._
 
 
+
+## Windows 10 이상
+아래 링크 가이드 문서 참조
 [Docker on Windows 10](https://github.com/ykhwang/ykhwang-github.com/blob/master/Program%20Install%20on%20Windows%20Docker.pdf)
