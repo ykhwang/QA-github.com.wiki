@@ -1,16 +1,14 @@
 
 ## Chrome에서 특정 페이지로 이동하는 샘플 스크립트
-`# -*- coding: utf-8 -*-
+`coding: utf-8 -*-
 import time
 import sys
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 
-
-# Chrome WebDriver를 이용해 Chrome을 실행합니다.
 driver = webdriver.Chrome('D:\AutoTest\chromedriver.exe')
 
-# www.google.com으로 이동합니다.
+ www.google.com으로 이동합니다.
 driver.get("http://127.0.0.1:8003")
 time.sleep(2)
 
@@ -18,29 +16,28 @@ time.sleep(2)
 continue_link = driver.find_element_by_partial_link_text('export_yk.html')
 time.sleep(5)
 
-# 해당 링크를 클릭합니다.
+ 해당 링크를 클릭합니다.
 continue_link.click()
 time.sleep(5)
 
-# WebDriver를 종료합니다. (브라우저 닫기)
-#driver.quit()
+WebDriver를 종료합니다. (브라우저 닫기)
 `
 
 
 ## Chrome Extension 설치
-`# -*- coding: utf-8 -*-
+`coding: utf-8
 import time
 import sys
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 
 
-# Chrome WebDriver를 이용해 Chrome을 실행합니다.
+Chrome WebDriver를 이용해 Chrome을 실행합니다.
 opt = webdriver.ChromeOptions()
 opt.add_extension('D:/AutoTest/cmjijpmellgcnlaogimdoncdjidacklc.crx')
 driver = webdriver.Chrome('D:\AutoTest\chromedriver.exe', options=opt)
 
-# www.google.com으로 이동합니다.
+www.google.com으로 이동합니다.
 driver.get("http://127.0.0.1:8003")
 time.sleep(2)
 
@@ -48,16 +45,16 @@ time.sleep(2)
 continue_link = driver.find_element_by_partial_link_text('export_yk.html')
 time.sleep(5)
 
-# 해당 링크를 클릭합니다.
+해당 링크를 클릭합니다.
 continue_link.click()
 time.sleep(5)
 
-# WebDriver를 종료합니다. (브라우저 닫기)
-#driver.quit()
+WebDriver를 종료합니다. (브라우저 닫기)
+driver.quit()
 `
 
 전체 자동화 테스트 스크립트
-`# -*- coding: utf-8 -*-
+`coding: utf-8
 import time
 import sys
 import os.path
@@ -85,9 +82,7 @@ def CaptureTestCase(webdriver) :
         capure.click()
         time.sleep(2)
         
-        data = json.loads(webdriver.find_element_by_id('message').text) 
-    #    print (data["status"])
-       
+        data = json.loads(webdriver.find_element_by_id('message').text)        
         if data["status"]=='success':
            if os.path.isfile(CaptureFile):
               print('Success Capture! :-)')
@@ -112,18 +107,18 @@ def ExportTestCase(webdriver) :
         ExportVideoFile="test.mov"
         
     try:
-#Export 시작 시간 설정
+Export 시작 시간 설정
         startTime= webdriver.find_element_by_name('Start')
         startTime.click()
         time.sleep(5)
-#Export 시작 시간 Response code 확인        
+Export 시작 시간 Response code 확인        
         startTimeRes = json.loads(webdriver.find_element_by_id('message').text) 
         if startTimeRes["action"]=='backup_start_video' and startTimeRes["status"]=='success':
-#Export 종료 시간 설정        
+Export 종료 시간 설정        
             endTime= webdriver.find_element_by_name('END')
             endTime.click()
             time.sleep(5)
-#Export 종료 시간 Response code 확인        
+Export 종료 시간 Response code 확인        
             endTimeRes = json.loads(webdriver.find_element_by_id('message').text)
             if endTimeRes["action"]=='backup_end_video' and endTimeRes["status"]=='success':
                 if os.path.isfile(ExportVideoFile):
@@ -149,7 +144,7 @@ def LinkToExportPage(webdriver):
         continue_link = webdriver.find_element_by_partial_link_text('export_yk.html')
         time.sleep(5)
         
-        # 해당 링크를 클릭합니다.
+해당 링크를 클릭합니다.
         try:
             continue_link.click()
             time.sleep(5)
@@ -167,12 +162,12 @@ def LinkToExportPage(webdriver):
     
     
 def Capture_Export_TestSuit_Main():   
-    # Chrome WebDriver를 이용해 Chrome을 실행합니다.
+Chrome WebDriver를 이용해 Chrome을 실행합니다.
     opt = webdriver.ChromeOptions()
     opt.add_extension('D:/AutoTest/cmjijpmellgcnlaogimdoncdjidacklc.crx')
     driver = webdriver.Chrome('D:\AutoTest\chromedriver.exe', options=opt)
 
-    # www.google.com으로 이동합니다.
+www.google.com으로 이동합니다.
     print('Link CKC Test WebSite')
     driver.get("http://127.0.0.1:8003")
     time.sleep(2)
