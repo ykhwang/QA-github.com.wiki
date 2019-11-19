@@ -1,1 +1,1 @@
-"자동화 테스트 스크립트 보기":https://github.com/ykhwang/QA-github.com/blob/master/selenium2.pdf
+"Selenium 자동화 테스트 스크립트 보기":https://github.com/ykhwang/QA-github.com/blob/master/selenium2.pdf
